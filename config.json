@@ -1,0 +1,6 @@
+{
+    "server": "ws://159.65.65.228:8080",
+    "robotId": "robot_001",
+    "token": "robot_secret"
+  }
+  

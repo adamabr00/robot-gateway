@@ -3,12 +3,14 @@
 
 const WebSocket = require("ws");
 
-const SERVER = process.env.SERVER || "ws://YOUR_VPS_IP:8080";
-const ROBOT_ID = process.env.ROBOT_ID || "robot_001";
-const ROBOT_TOKEN = process.env.ROBOT_TOKEN || "robot_secret";
+const path = require("path");
+const config = require(path.join(__dirname, "config.json"));
+const SERVER = config.server;
+const ROBOT_ID = config.robotId;
+const ROBOT_TOKEN = config.token;
 
 // Deadman timeout: if no drive cmd within this window, stop
-const DEADMAN_MS = 300;
+const DEADMAN_MS = 1200;
 
 let ws;
 let lastCmdAt = 0;
