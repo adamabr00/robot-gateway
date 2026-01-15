@@ -1,0 +1,23 @@
+{
+  "name": "robot-gateway",
+  "version": "1.0.0",
+  "main": "robot_client.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adamabr00/robot-gateway.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/adamabr00/robot-gateway/issues"
+  },
+  "homepage": "https://github.com/adamabr00/robot-gateway#readme",
+  "description": "",
+  "dependencies": {
+    "ws": "^8.19.0"
+  }
+}
